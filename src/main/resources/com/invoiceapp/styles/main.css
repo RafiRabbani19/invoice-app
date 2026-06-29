@@ -1,0 +1,240 @@
+/* Monotone UI with clean aesthetics */
+
+.root-pane {
+    -fx-background-color: #f4f5f7;
+    -fx-font-family: "Segoe UI", "Inter", "Roboto", sans-serif;
+}
+
+.card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.05), 10, 0, 0, 4);
+}
+
+.title-text {
+    -fx-text-fill: #1a1a1a;
+}
+
+.input-field {
+    -fx-background-color: #f9f9f9;
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-padding: 8px 12px;
+    -fx-text-fill: #333333;
+    -fx-font-size: 14px;
+}
+
+.input-field:focused {
+    -fx-border-color: #333333;
+    -fx-background-color: #ffffff;
+}
+
+.primary-btn {
+    -fx-background-color: #1a1a1a;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 20px;
+    -fx-background-radius: 4px;
+    -fx-cursor: hand;
+}
+
+.primary-btn:hover {
+    -fx-background-color: #333333;
+}
+
+.primary-btn:pressed {
+    -fx-background-color: #000000;
+}
+
+.error-text {
+    -fx-text-fill: #d32f2f;
+    -fx-font-size: 12px;
+}
+
+/* Sidebar and Main Layout Styles */
+.sidebar {
+    -fx-background-color: #ffffff;
+    -fx-border-color: transparent #e0e0e0 transparent transparent;
+    -fx-border-width: 1px;
+}
+
+.logo-text {
+    -fx-text-fill: #1a1a1a;
+}
+
+.nav-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #666666;
+    -fx-font-size: 14px;
+    -fx-alignment: BASELINE_LEFT;
+    -fx-padding: 10px 15px;
+    -fx-cursor: hand;
+    -fx-background-radius: 6px;
+}
+
+.nav-btn:hover {
+    -fx-background-color: #f0f0f0;
+    -fx-text-fill: #1a1a1a;
+}
+
+.nav-btn:pressed {
+    -fx-background-color: #e0e0e0;
+}
+
+.profile-section {
+    -fx-background-color: #f9f9f9;
+    -fx-background-radius: 8px;
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 8px;
+}
+
+.profile-name {
+    -fx-font-weight: bold;
+    -fx-text-fill: #1a1a1a;
+    -fx-padding: 0 0 10px 0;
+}
+
+.logout-btn {
+    -fx-background-color: transparent;
+    -fx-border-color: #d32f2f;
+    -fx-text-fill: #d32f2f;
+    -fx-border-radius: 4px;
+    -fx-cursor: hand;
+}
+
+.logout-btn:hover {
+    -fx-background-color: #ffebee;
+}
+
+.page-title {
+    -fx-text-fill: #1a1a1a;
+}
+
+/* Dashboard Specific Styles */
+.content-pane {
+    -fx-background-color: transparent;
+}
+
+.metric-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8px;
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 8px;
+    -fx-padding: 20px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.02), 5, 0, 0, 2);
+}
+
+.metric-title {
+    -fx-text-fill: #666666;
+    -fx-font-size: 14px;
+    -fx-padding: 0 0 5px 0;
+}
+
+.metric-value {
+    -fx-text-fill: #1a1a1a;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.metric-value-success {
+    -fx-text-fill: #2e7d32;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.metric-value-danger {
+    -fx-text-fill: #c62828;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.secondary-btn {
+    -fx-background-color: transparent;
+    -fx-border-color: #cccccc;
+    -fx-text-fill: #333333;
+    -fx-border-radius: 4px;
+    -fx-padding: 8px 16px;
+    -fx-cursor: hand;
+}
+
+.secondary-btn:hover {
+    -fx-background-color: #f0f0f0;
+}
+
+.filter-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8px;
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 8px;
+    -fx-padding: 15px;
+}
+
+.chart-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8px;
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 8px;
+    -fx-padding: 20px;
+}
+
+.table-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8px;
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 8px;
+    -fx-padding: 20px;
+}
+
+.section-title {
+    -fx-text-fill: #1a1a1a;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+/* Table View Minimalist Styling */
+.table-view {
+    -fx-background-color: transparent;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 1px 0 0 0;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #f9f9f9;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-padding: 8px 5px;
+    /* Match left/right cell padding */
+}
+
+.table-view .column-header .label {
+    -fx-alignment: CENTER-LEFT;
+}
+
+.table-view .table-cell {
+    -fx-border-color: transparent transparent #f0f0f0 transparent;
+    -fx-padding: 10px 5px;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #f5f5f5;
+}
+
+/* Styling for Top Customers Bar Chart */
+#topCustomersChart .chart-bar {
+    -fx-bar-fill: #707070;
+}
+
+#topCustomersChart .chart-plot-background {
+    -fx-background-color: transparent;
+}
+
+#topCustomersChart .chart-vertical-grid-lines {
+    -fx-stroke: transparent;
+}
+
+#topCustomersChart .chart-horizontal-grid-lines {
+    -fx-stroke: #f0f0f0;
+}

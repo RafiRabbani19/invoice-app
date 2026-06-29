@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" spacing="20.0" styleClass="root-pane" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.invoiceapp.controllers.LoginController">
+    <padding>
+        <Insets bottom="40.0" left="40.0" right="40.0" top="40.0" />
+    </padding>
+
+    <VBox alignment="CENTER" maxWidth="400.0" spacing="15.0" styleClass="card">
+        <padding>
+            <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+        </padding>
+
+        <Label styleClass="title-text" text="Welcome Back">
+            <font>
+                <Font name="System Bold" size="24.0" />
+            </font>
+        </Label>
+        
+        <Label text="Please log in to manage your invoices" textFill="#666666" />
+
+        <VBox spacing="5.0">
+            <Label text="Username" />
+            <TextField fx:id="usernameField" promptText="Enter your username" styleClass="input-field" />
+        </VBox>
+
+        <VBox spacing="5.0">
+            <Label text="Password" />
+            <PasswordField fx:id="passwordField" promptText="Enter your password" styleClass="input-field" />
+        </VBox>
+
+        <Label fx:id="errorLabel" styleClass="error-text" text="" />
+
+        <Button maxWidth="Infinity" mnemonicParsing="false" onAction="#handleLogin" styleClass="primary-btn" text="Log In" />
+
+        <Hyperlink onAction="#handleRegisterLink" text="Don't have an account? Register here" />
+    </VBox>
+</VBox>

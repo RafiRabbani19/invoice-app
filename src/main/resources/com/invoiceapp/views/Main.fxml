@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane prefHeight="700.0" prefWidth="1100.0" styleClass="root-pane" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.invoiceapp.controllers.MainController">
+   <left>
+      <VBox prefWidth="250.0" styleClass="sidebar" BorderPane.alignment="CENTER">
+         <children>
+            <Label styleClass="logo-text" text="InvoiceApp.">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+               <VBox.margin>
+                  <Insets bottom="40.0" left="20.0" right="20.0" top="30.0" />
+               </VBox.margin>
+            </Label>
+            
+            <Button maxWidth="Infinity" mnemonicParsing="false" onAction="#showDashboard" styleClass="nav-btn" text="Dashboard">
+               <VBox.margin><Insets bottom="10.0" left="15.0" right="15.0" /></VBox.margin>
+            </Button>
+            <Button maxWidth="Infinity" mnemonicParsing="false" onAction="#showInvoices" styleClass="nav-btn" text="Invoices">
+               <VBox.margin><Insets bottom="10.0" left="15.0" right="15.0" /></VBox.margin>
+            </Button>
+            <Button maxWidth="Infinity" mnemonicParsing="false" onAction="#showCustomers" styleClass="nav-btn" text="Customers">
+               <VBox.margin><Insets bottom="10.0" left="15.0" right="15.0" /></VBox.margin>
+            </Button>
+            
+            <Region VBox.vgrow="ALWAYS" />
+            
+            <VBox styleClass="profile-section">
+               <children>
+                  <Label fx:id="adminNameLabel" styleClass="profile-name" text="Admin" />
+                  <Button maxWidth="Infinity" mnemonicParsing="false" onAction="#handleLogout" styleClass="logout-btn" text="Logout" />
+               </children>
+               <VBox.margin>
+                  <Insets bottom="20.0" left="15.0" right="15.0" />
+               </VBox.margin>
+               <padding>
+                  <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+               </padding>
+            </VBox>
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <StackPane fx:id="contentArea" prefHeight="150.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <padding>
+            <Insets bottom="20.0" left="30.0" right="30.0" top="30.0" />
+         </padding>
+      </StackPane>
+   </center>
+</BorderPane>

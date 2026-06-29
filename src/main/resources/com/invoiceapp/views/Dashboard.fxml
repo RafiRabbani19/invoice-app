@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.chart.PieChart?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<ScrollPane fitToWidth="true" styleClass="content-pane" stylesheets="@../styles/main.css" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.invoiceapp.controllers.DashboardController">
+   <content>
+      <VBox spacing="20.0">
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </padding>
+         <children>
+            <Label styleClass="page-title" text="Dashboard">
+               <font>
+                  <Font name="System Bold" size="28.0" />
+               </font>
+            </Label>
+            
+            <!-- Metric Cards -->
+            <HBox spacing="20.0">
+               <children>
+                  <VBox HBox.hgrow="ALWAYS" styleClass="metric-card">
+                     <children>
+                        <Label styleClass="metric-title" text="Total Outstanding" />
+                        <Label fx:id="totalOutstandingLabel" styleClass="metric-value" text="Rp 0" />
+                     </children>
+                  </VBox>
+                  <VBox HBox.hgrow="ALWAYS" styleClass="metric-card">
+                     <children>
+                        <Label styleClass="metric-title" text="Paid This Month" />
+                        <Label fx:id="paidThisMonthLabel" styleClass="metric-value-success" text="Rp 0" />
+                     </children>
+                  </VBox>
+                  <VBox HBox.hgrow="ALWAYS" styleClass="metric-card">
+                     <children>
+                        <Label styleClass="metric-title" text="Collection Rate" />
+                        <Label fx:id="collectionRateLabel" styleClass="metric-value" text="0%" />
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+            
+            <!-- Charts Section -->
+            <HBox spacing="20.0" VBox.vgrow="ALWAYS">
+               <children>
+                  <VBox HBox.hgrow="ALWAYS" styleClass="chart-card">
+                     <children>
+                        <Label styleClass="section-title" text="Top 5 Customers by Debt" />
+                        <BarChart fx:id="topCustomersChart" legendVisible="false" prefHeight="250.0">
+                          <xAxis>
+                            <CategoryAxis side="BOTTOM" />
+                          </xAxis>
+                          <yAxis>
+                            <NumberAxis side="LEFT" />
+                          </yAxis>
+                        </BarChart>
+                     </children>
+                  </VBox>
+                  <VBox styleClass="chart-card">
+                     <children>
+                        <Label styleClass="section-title" text="Status Breakdown" />
+                        <PieChart fx:id="statusPieChart" prefHeight="250.0" prefWidth="300.0" />
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+            
+            <!-- Due Invoices Table -->
+            <VBox styleClass="table-card" VBox.vgrow="ALWAYS">
+               <children>
+                  <Label styleClass="section-title" text="Due in Next 14 Days">
+                     <VBox.margin>
+                        <Insets bottom="10.0" />
+                     </VBox.margin>
+                  </Label>
+                  <TableView fx:id="dueInvoicesTable" prefHeight="200.0" VBox.vgrow="ALWAYS">
+                    <columns>
+                      <TableColumn fx:id="colCustomer" prefWidth="200.0" text="Customer Name" />
+                      <TableColumn fx:id="colInvoiceNum" prefWidth="150.0" text="Invoice #" />
+                        <TableColumn fx:id="colDebt" prefWidth="150.0" text="Total Debt" />
+                        <TableColumn fx:id="colDueIn" prefWidth="150.0" text="Due In" />
+                    </columns>
+                     <columnResizePolicy>
+                        <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                     </columnResizePolicy>
+                  </TableView>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </content>
+</ScrollPane>
